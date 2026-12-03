@@ -4,10 +4,8 @@ import { Image as ImageIcon, Search, RefreshCw, Upload, CheckCircle } from 'luci
 
 // --- CONFIGURATION ---
 // 1. Replace with your actual API Gateway Stage URL
-const API_URL = "import.meta.env.VITE_API_URL"; 
-// 2. Replace with your actual Resized S3 Bucket URL
-const RESIZED_BUCKET_URL = "import.meta.env.VITE_RESIZED_S3_URL;";
-
+const API_URL = import.meta.env.VITE_API_URL;
+const RESIZED_BUCKET_URL = import.meta.env.VITE_RESIZED_S3_URL;
 function App() {
   const [images, setImages] = useState([]);
   const [searchTerm, setSearchTerm] = useState("");
